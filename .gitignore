@@ -1,0 +1,19 @@
+# 运行时产生的数据，不入库（保留目录本身）
+storage/database/*.json
+storage/framework/views/*.php
+storage/framework/cache/*
+storage/sessions/*
+storage/logs/*
+storage/*.log
+!.gitkeep
+
+# 编辑器与系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# 依赖（本项目不使用，保留以防后续引入）
+vendor/
+node_modules/
